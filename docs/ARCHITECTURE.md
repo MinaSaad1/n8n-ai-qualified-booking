@@ -48,7 +48,7 @@ Why a Set node and not env vars: env vars are fine for secrets but invisible to 
 
 ### Claude Qualification Model (`lmChatAnthropic`)
 
-Anthropic chat model node, configured for `claude-sonnet-4-5` (Sonnet 4.6 in shorthand) with `maxTokens: 600`. This is enough for a verdict + reasoning + confidence, not enough for the model to wander into long-form rationalization.
+Anthropic chat model node, configured for `claude-sonnet-4-6` with `maxTokens: 600`. This is enough for a verdict + reasoning + confidence, not enough for the model to wander into long-form rationalization.
 
 The chat model node has no prompt of its own, it just provides the LLM connection. The actual prompt lives in the chain node that consumes it.
 

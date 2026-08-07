@@ -45,7 +45,7 @@ Defense in depth, none of these are individually sufficient.
 
 **Problem**: The whole value proposition is that the Calendly link is gated behind qualification. If the link leaks, the workflow has no point.
 
-**Fix**: 
+**Fix**:
 
 1. The link lives only in the Config node and is referenced as `{{ $json.calendly_link }}` only in `Email Send Calendar Link`.
 2. Audit the other two email nodes periodically, no `calendly_link` reference, no hard-coded URL pasted by mistake.

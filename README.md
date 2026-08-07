@@ -139,7 +139,7 @@ Once one round trip works, activate the workflow. The webhook is live the moment
 - **Different intake form provider**: any service that can POST JSON to a URL works. Tally, Typeform, Google Forms (via Apps Script), Fillout, Jotform, even a custom HTML form on your site. The Config node uses `||` fallbacks for field name variation.
 - **Slack notification on qualified**: add a Slack node after `Email Send Calendar Link` to ping yourself the moment a qualified booking lands. Useful when you want to start prep before they pick a slot.
 - **Borderline goes to your inbox first, not theirs**: edit the **Email Review Notification** node to send to your own address with the prospect's submission summary, so you read and decide before any email reaches them.
-- **Different model**: swap `claude-sonnet-4-5` for `claude-haiku-4-5` if cost matters more than nuance. Haiku is fine for clear-cut Qualified vs Not a Fit, but loses ground on Borderline judgment calls.
+- **Different model**: swap `claude-sonnet-4-6` for `claude-sonnet-4-6` if cost matters more than nuance. Haiku is fine for clear-cut Qualified vs Not a Fit, but loses ground on Borderline judgment calls.
 - **CRM sync instead of Sheets**: replace the `Log All to Sheets` node with HubSpot, Pipedrive, Attio, or whatever you use. The output shape (score, reasoning, confidence, all the form fields) maps cleanly to a contact record with custom fields.
 - **Auto-delete declined leads after 30 days**: add a separate scheduled workflow that purges old `Not a Fit` rows from the sheet for data hygiene.
 
