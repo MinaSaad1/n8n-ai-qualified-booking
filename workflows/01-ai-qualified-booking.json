@@ -119,8 +119,8 @@
       "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
       "typeVersion": 1.5,
       "position": [
-        440,
-        0
+        512,
+        190
       ],
       "parameters": {
         "model": {
@@ -159,7 +159,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        660,
+        788,
         0
       ],
       "parameters": {
@@ -172,7 +172,7 @@
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.2,
       "position": [
-        880,
+        1008,
         0
       ],
       "parameters": {
@@ -258,7 +258,7 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
-        1100,
+        1228,
         -240
       ],
       "parameters": {
@@ -280,7 +280,7 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
-        1100,
+        1228,
         0
       ],
       "parameters": {
@@ -302,7 +302,7 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
-        1100,
+        1228,
         240
       ],
       "parameters": {
@@ -324,7 +324,7 @@
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
       "position": [
-        1320,
+        1448,
         0
       ],
       "parameters": {
@@ -365,7 +365,7 @@
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.1,
       "position": [
-        1320,
+        1448,
         -240
       ],
       "parameters": {
