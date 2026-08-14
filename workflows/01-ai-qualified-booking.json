@@ -2,7 +2,7 @@
   "name": "AI Qualified Booking",
   "tags": [
     {
-      "name": "NTF-Playbook"
+      "name": "n8n-ai-agents"
     }
   ],
   "settings": {
